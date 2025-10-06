@@ -60,17 +60,17 @@ function changeCurrency() {
    
     if (currencySelect.value == "euro") { 
         currencyName.innerHTML = "Euro"
-        currencyImage.src = "./assets/euro.png"
+        currencyImage.src = "./assets/result_euro.png"
     }
 
     if (currencySelect.value == "libra") { 
         currencyName.innerHTML = "Libra"
-        currencyImage.src = "./assets/libra.png"
+        currencyImage.src = "./assets/result_libra.png"
     }
 
     if (currencySelect.value == "iene") { 
         currencyName.innerHTML = "Iene"
-        currencyImage.src = "./assets/iene.png"
+        currencyImage.src = "./assets/result_iene.png"
     }
 
     convertValues()
