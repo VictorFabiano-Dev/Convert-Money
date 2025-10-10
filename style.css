@@ -89,11 +89,6 @@ section {
   gap: 4px;
 }
 
-.currency-img {
-  max-width: 50%;
-  height: auto;
-}
-
 
 .currency {
   color: #777777;
